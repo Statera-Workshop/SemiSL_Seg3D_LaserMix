@@ -1,0 +1,17 @@
+{
+ "name": "scn4_lasermix",
+ "group": "P4_SCENE",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the reference: 10 % supervised",
+ "metric": "val point mIoU (4 classes)",
+ "value": 0.4965,
+ "chance": 0.5887,
+ "first10_loss": 0.35138,
+ "last10_loss": 0.03407,
+ "gpu_h": 0.9,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 09:46",
+ "notes": "LaserMix (Kong et al. 2023): labelled and unlabelled scans interlaced by laser inclination bands, EMA teacher pseudo labels (0.9), consistency of the mixed scans; 10 % of the scans labelled; class IoU [0.968, 0.634, 0.289, 0.094], reference [0.979, 0.629, 0.489, 0.258]; 8000 steps, batch 8; peak VRAM 9.3 GiB; seed 777"
+}
